@@ -89,9 +89,9 @@ Desde hace casi 4 años, “okupamos” un espacio dentro de las oficinas de la 
 
 # Qué ofrecemos
 
-Salario 22.000€-28.000€
-Horario flexible.
-Equipo portátil y posibilidad de trabajar desde casa los días que quieras.
+Salario entre 22.000€ y 28.000€ brutos anuales
+Horario flexible aunque intentamos coincidir al menos 5 horas con el resto del equipo (entre las 9h. y las 14h.).
+Equipo portátil
+Posibilidad puntual de trabajar en remoto; aunque preferimos el "calorcico" de nuestra oficina en Mutilva.
 Formación.
 Participa en la gira “540 On tour” que consiste en recorrer las mejores conferencias técnicas de toda España.
-Oficina en Mutilva.
