@@ -1,12 +1,21 @@
 # Sobre nosotros
 
-540 surgió hace 5 años con la idea de darle “vuelta y media” a cualquier idea o problema que cayese en nuestras manos para resolverlo con la mejor solución posible.
+540 surgió hace 6 años con la idea de darle “vuelta y media (540 grados)” a cualquier idea o problema que cayese en nuestras manos para resolverlo con la mejor solución posible.
 
 
-Nos definimos como un equipo de desarrollo software especializado en soluciones web y móvil. En nuestro día a día tratamos de construir software mantenible, bien diseñado y que aporte valor constantemente a través de aplicar prácticas ágiles y extreme programming.
+Nuestro propósito es romper las fricciones que existen entre negocio y la parte técnica. Para ello, tratamos de alinear los objetivos estratégicos y de negocio de una organización y su equipo técnico construyendo software mantenible, bien diseñado y que aporte valor constantemente a través de aplicar prácticas ágiles y extreme programming.
 
 
 Actualmente contamos con clientes nacionales e internacionales siendo Acciona, Biko, Helvetia, Tekman o das-Nano algunos de los principales.
+
+# Principios y valores
+
+- Modelar el trabajo como nosotros queremos.
+- Trabajar juntos.
+- Las personas siempre están por delante. 
+- Nos importa la forma en la que se hacen las cosas y gente con la que se hacen.
+- Nos preocupamos por hacer las cosas bien.
+- Hacemos las cosas con felicidad.
 
 
 # Impacto y responsabilidad
@@ -67,31 +76,31 @@ Que no te cases con una única tecnología y que te guste probar cosas nuevas.
 
 ### Y sería genial si además:
 
-Te manejas con soltura en algunos de los lenguajes que utilizamos habitualmente: Javascript, PHP, Python, HTML o CSS3.
+Te manejas con soltura en algunos de los lenguajes que utilizamos habitualmente: Javascript, TypeScript, PH o Python.
 Conoces algunos frameworks como Symfony, React o React Native.
 Estás acostumbrado a trabajar con AWS.
 Has utilizado Docker en desarrollo y producción.
-Tienes conocimientos de buenas prácticas de programación: clean code, SOLID, refactoring, testing, TDD o DDD.
+Tienes conocimientos de buenas prácticas de programación: clean code, diseño simple, refactoring, testing, TDD o DDD.
 Te sientes cómodo trabajando en un entorno de integración continua, despliegue continuo, revisiones de código y pull requests.
 Tienes soltura con Git.
 Has desarrollado previamente single-page applications y aplicaciones móviles.
-Sabes quiénes son Kent Beck y Martin Fowler.
+Sabes quiénes son Kent Beck, Martin Fowler, Ron Jeffries o Sandro Mancuso.
 
 # Con quién lo harás
 
-El equipo de 540 (@540info) lo formamos actualmente cinco personas: Pablo Albizu Balerdi (@pabloalbizu), Gorka Moreno Asín (@gorkma), Iker Mariñelarena Cabeza (@wricka69), Mikel Ros León (@mikelros_) y Javier Gutiérrez Fernández (@javi_gut95). Pablo, Gorka e Iker son los fundadores de la empresa pero tratamos de que todas las personas del equipo tengan una visión clara y puedan participar en la toma de decisiones.
+El equipo de 540 (@540info) lo formamos actualmente cinco personas: Pablo Albizu Balerdi (@pabloalbizu), Gorka Moreno Asín (@gorkma), Iker Mariñelarena Cabeza (@wricka69), Mikel Ros León (@mikelros_), Javier Gutiérrez Fernández (@javi_gut95), Esther Elizagaray e Irati Casi. Pablo, Gorka e Iker son los fundadores de la empresa pero tratamos de que todas las personas del equipo tengan una visión clara y puedan participar en la toma de decisiones.
 
 
 # Dónde lo harás
 
-Desde hace casi 4 años, “okupamos” un espacio dentro de las oficinas de la empresa Biko en Mutilva. Esto nos permite compartir espacio con más de 60 profesionales de muy diversos perfiles (consultores de negocio, diseñadores, programadores, etc.) y crear relaciones más que interesantes. Los almuerzos multitudiniarios los días de cumpleaños son un pilar fundametal de la relación ;)
+Desde hace casi 5 años, “okupamos” un espacio dentro de las oficinas de la empresa Biko en Mutilva. Esto nos permite compartir espacio con más de 60 profesionales de muy diversos perfiles (consultores de negocio, diseñadores, programadores, etc.) y crear relaciones más que interesantes. Los almuerzos multitudiniarios los días de cumpleaños son un pilar fundametal de la relación ;)
 
 
 # Qué ofrecemos
 
-Salario entre 22.000€ y 28.000€ brutos anuales
+Salario entre 25.000€ y 35.000€ brutos anuales
 Horario flexible aunque intentamos coincidir al menos 5 horas con el resto del equipo (entre las 9h. y las 14h.).
 Equipo portátil
-Posibilidad puntual de trabajar en remoto; aunque preferimos el "calorcico" de nuestra oficina en Mutilva.
-Formación.
+Posibilidad de trabajar en remoto; aunque preferimos el "calorcico" de nuestra oficina en Mutilva.
+Presupuesto para formación.
 Participa en la gira “540 On tour” que consiste en recorrer las mejores conferencias técnicas de toda España.
