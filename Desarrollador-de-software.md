@@ -39,9 +39,6 @@ Conocerás a todos los compañeros del equipo y habrás empezado a empaparte de 
 Habrás avanzando con tu formación y estarás familiarizado con las principales técnicas y lenguajes que aplicamos en nuestro día a día. Tus líneas de código serán revisadas por otros miembros del equipo y de la misma forma, tú también habrás revisado código de otros con el objetivo de seguir aprendiendo.
 
 
-Más que probablemente, habrás asistido a alguna conferencia y esto te habrá posibilitado conocer a otros profesionales, compartir conocimiento con ellos y sobrevivir a esa primera noche de juerga con el equipo.
-
-
 # En 6 meses…
 
 Ya no aprenderás sólo de los demás, crearás tus propios enfoques y adaptarás lo que has aprendido. Tu integración será completa, habrás celebrado varias salidas a producción y habrás aportado en propuestas comerciales y decisiones estratégicas. Habrás ido de sidrería con el equipo.
@@ -93,7 +90,7 @@ El equipo de 540 (@540info) lo formamos actualmente cinco personas: Pablo Albizu
 
 # Dónde lo harás
 
-Desde hace casi 5 años, “okupamos” un espacio dentro de las oficinas de la empresa Biko en Mutilva. Esto nos permite compartir espacio con más de 60 profesionales de muy diversos perfiles (consultores de negocio, diseñadores, programadores, etc.) y crear relaciones más que interesantes. Los almuerzos multitudiniarios los días de cumpleaños son un pilar fundametal de la relación ;)
+Desde hace casi 5 años, “okupamos” un espacio dentro de las oficinas de la empresa Biko en Mutilva. Esto nos permite compartir espacio con más de 60 profesionales de muy diversos perfiles (consultores de negocio, diseñadores, programadores, etc.) y crear relaciones más que interesantes. Los almuerzos multitudiniarios los días de cumpleaños son un pilar fundamental de la relación ;)
 
 
 # Qué ofrecemos
@@ -103,4 +100,4 @@ Desde hace casi 5 años, “okupamos” un espacio dentro de las oficinas de la 
 - Equipo portátil.
 - Posibilidad de trabajar en remoto; aunque preferimos el "calorcico" de nuestra oficina en Mutilva.
 - Presupuesto para formación.
-- Participa en la gira “540 On tour” que consiste en recorrer las mejores conferencias técnicas de toda España.
+- Participa en la gira “540 On tour” (actualmente cancelada) que consiste en recorrer las mejores conferencias técnicas de toda España.
