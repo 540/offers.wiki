@@ -99,8 +99,13 @@ Desde hace casi 5 años, “okupamos” un espacio dentro de las oficinas de la 
 # Qué ofrecemos
 
 Salario entre 25.000€ y 35.000€ brutos anuales.
+
 Horario flexible aunque intentamos coincidir al menos 5 horas con el resto del equipo (entre las 9h. y las 14h.).
+
 Equipo portátil.
+
 Posibilidad de trabajar en remoto; aunque preferimos el "calorcico" de nuestra oficina en Mutilva.
+
 Presupuesto para formación.
+
 Participa en la gira “540 On tour” que consiste en recorrer las mejores conferencias técnicas de toda España.
