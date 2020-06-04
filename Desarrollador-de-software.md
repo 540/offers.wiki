@@ -10,12 +10,12 @@ Actualmente contamos con clientes nacionales e internacionales siendo Acciona, B
 
 # Principios y valores
 
-- Modelar el trabajo como nosotros queremos.
-- Trabajar juntos.
 - Las personas siempre están por delante. 
-- Nos importa la forma en la que se hacen las cosas y gente con la que se hacen.
 - Nos preocupamos por hacer las cosas bien.
 - Hacemos las cosas con felicidad.
+- Trabajar juntos.
+- Nos importa la forma en la que se hacen las cosas y gente con la que se hacen.
+- En definitiva, modelar el trabajo como nosotros queremos.
 
 
 # Impacto y responsabilidad
