@@ -85,7 +85,7 @@ Sabes quiénes son Kent Beck, Martin Fowler, Ron Jeffries o Sandro Mancuso.
 
 # Con quién lo harás
 
-El equipo de 540 (@540info) lo formamos actualmente cinco personas: Pablo Albizu Balerdi (@pabloalbizu), Gorka Moreno Asín (@gorkma), Iker Mariñelarena Cabeza (@wricka69), Mikel Ros León (@mikelros_), Javier Gutiérrez Fernández (@javi_gut95), Esther Elizagaray () e Irati Casi (@iraticasi). Pablo, Gorka e Iker son los fundadores de la empresa pero tratamos de que todas las personas del equipo tengan una visión clara y puedan participar en la toma de decisiones.
+El equipo de 540 (@540info) lo formamos actualmente siete personas: Pablo Albizu Balerdi (@pabloalbizu), Gorka Moreno Asín (@gorkma), Iker Mariñelarena Cabeza (@wricka69), Mikel Ros León (@mikelros_), Javier Gutiérrez Fernández (@javi_gut95), Esther Elizagaray Bezunartea (@calamito_) e Irati Casi Satrústegui (@iraticasi). Pablo, Gorka e Iker son los fundadores de la empresa pero tratamos de que todas las personas del equipo tengan una visión clara y puedan participar en la toma de decisiones.
 
 
 # Dónde lo harás
