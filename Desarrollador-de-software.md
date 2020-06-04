@@ -6,7 +6,7 @@
 Nuestro propósito es romper las fricciones que existen entre negocio y la parte técnica. Para ello, tratamos de alinear los objetivos estratégicos y de negocio de una organización y su equipo técnico construyendo software mantenible, bien diseñado y que aporte valor constantemente a través de aplicar prácticas ágiles y extreme programming.
 
 
-Actualmente contamos con clientes nacionales e internacionales siendo Acciona, Biko, Helvetia, Tekman o das-Nano algunos de los principales.
+Actualmente contamos con clientes nacionales e internacionales siendo Acciona, Biko, Lookiero, Saltoki o Veridas algunos de los principales.
 
 # Principios y valores
 
@@ -24,7 +24,7 @@ Como desarrollador o desarrolladora de software en 540 tendrás la oportunidad d
 
 Desarrollo de aplicaciones web y móvil de calidad a medida: analizamos el problema que nos presenta el cliente para construir la solución más óptima.
 Ayudamos a equipos a mejorar su forma de construir y entregar software buscando una mejora sustancial de su negocio.
-Impartimos formación especializada en testing, refactoring, TDD y también a medida de nuestros clientes.
+Impartimos formación especializada en testing, arquitectura de software, tecnologías concretas que utilizamos en nuestro día a día y también a medida para nuestros clientes.
 
 Te tocará programar, muchas veces trabajando en pair-programming, aplicaciones web y móvil con un código bien diseñado, fácil de adaptar ante requisitos cambiantes, barato de mantener y con una suite de tests que te den confianza en que todo funciona como debe hacerlo. No te quedarás sólo en la programación, trabajarás codo con codo con el cliente, estudiarás sus problemas y trabajarás en la solución.
 
@@ -56,7 +56,7 @@ En 540 tenemos una serie principios marcados a fuego y que nos guían en nuestra
 
 Entendemos el desarrollo de software como un trabajo de equipo y por tanto, el conocimiento compartido y la buena relación con los compañeros son sagrados.
 La excelencia técnica y la mejora continua son incuestionables y ponemos todos lo medios para ello: promovemos las buenas prácticas y la calidad, el aprendizaje y no escatimamos en herramientas, tiempo para formación y asistencia a conferencias.
-Proactividad, no nos conformamos con que las cosas “vayan bien” y siempre intentamos llevarlas al siguiente nivel.
+Proactividad, no nos conformamos con que las cosas “vayan bien” y siempre intentamos llevarlas al siguiente nivel y mejorar continuamente.
 Autoorganización y toma de decisiones en consenso por parte de todo el equipo.
 Disfrutamos trabajando con personas fuera de nuestra área de especialización.
 Confianza y libertad para asumir responsabilidades y cuestionar lo establecido.
@@ -76,7 +76,7 @@ Que no te cases con una única tecnología y que te guste probar cosas nuevas.
 
 ### Y sería genial si además:
 
-Te manejas con soltura en algunos de los lenguajes que utilizamos habitualmente: Javascript, TypeScript, PH o Python.
+Te manejas con soltura en algunos de los lenguajes que utilizamos habitualmente: Javascript, TypeScript, PHP o Python.
 Conoces algunos frameworks como Symfony, React o React Native.
 Estás acostumbrado a trabajar con AWS.
 Has utilizado Docker en desarrollo y producción.
@@ -88,7 +88,7 @@ Sabes quiénes son Kent Beck, Martin Fowler, Ron Jeffries o Sandro Mancuso.
 
 # Con quién lo harás
 
-El equipo de 540 (@540info) lo formamos actualmente cinco personas: Pablo Albizu Balerdi (@pabloalbizu), Gorka Moreno Asín (@gorkma), Iker Mariñelarena Cabeza (@wricka69), Mikel Ros León (@mikelros_), Javier Gutiérrez Fernández (@javi_gut95), Esther Elizagaray e Irati Casi. Pablo, Gorka e Iker son los fundadores de la empresa pero tratamos de que todas las personas del equipo tengan una visión clara y puedan participar en la toma de decisiones.
+El equipo de 540 (@540info) lo formamos actualmente cinco personas: Pablo Albizu Balerdi (@pabloalbizu), Gorka Moreno Asín (@gorkma), Iker Mariñelarena Cabeza (@wricka69), Mikel Ros León (@mikelros_), Javier Gutiérrez Fernández (@javi_gut95), Esther Elizagaray () e Irati Casi (@iraticasi). Pablo, Gorka e Iker son los fundadores de la empresa pero tratamos de que todas las personas del equipo tengan una visión clara y puedan participar en la toma de decisiones.
 
 
 # Dónde lo harás
