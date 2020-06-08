@@ -90,7 +90,7 @@ El equipo de 540 (@540info) lo formamos actualmente siete personas: Pablo Albizu
 
 # Dónde lo harás
 
-Desde hace casi 5 años, “okupamos” un espacio dentro de las oficinas de la empresa Biko en Mutilva. Esto nos permite compartir espacio con más de 60 profesionales de muy diversos perfiles (consultores de negocio, diseñadores, programadores, etc.) y crear relaciones más que interesantes. Los almuerzos multitudiniarios los días de cumpleaños son un pilar fundamental de la relación ;)
+Desde hace casi 5 años, “okupamos” un espacio dentro de las oficinas de la empresa Biko en Mutilva. Esto nos permite compartir espacio con más de 60 profesionales de muy diversos perfiles (consultores de negocio, diseñadores, programadores, etc.) y crear relaciones más que interesantes. Los almuerzos multitudinarios los días de cumpleaños son un pilar fundamental de la relación ;)
 
 
 # Qué ofrecemos
