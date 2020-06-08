@@ -26,7 +26,7 @@ Desarrollo de aplicaciones web y móvil de calidad a medida: analizamos el probl
 Ayudamos a equipos a mejorar su forma de construir y entregar software buscando una mejora sustancial de su negocio.
 Impartimos formación especializada en testing, arquitectura de software, tecnologías concretas que utilizamos en nuestro día a día y también a medida para nuestros clientes.
 
-Te tocará programar, muchas veces trabajando en pair-programming, aplicaciones web y móvil con un código bien diseñado, fácil de adaptar ante requisitos cambiantes, barato de mantener y con una suite de tests que te den confianza en que todo funciona como debe hacerlo. No te quedarás sólo en la programación, trabajarás codo con codo con el cliente, estudiarás sus problemas y trabajarás en la solución.
+Te tocará programar, muchas veces trabajando en pair-programming, aplicaciones web y móvil con un código bien diseñado, fácil de adaptar ante requisitos cambiantes, barato de mantener y con una suite de tests que te den confianza en que todo funciona como debe hacerlo. No te quedarás solo en la programación, trabajarás codo con codo con el cliente, estudiarás sus problemas y trabajarás en la solución.
 
 
 # En 1 mes…
@@ -36,12 +36,12 @@ Conocerás a todos los compañeros del equipo y habrás empezado a empaparte de 
 
 # En 3 meses…
 
-Habrás avanzando con tu formación y estarás familiarizado con las principales técnicas y lenguajes que aplicamos en nuestro día a día. Tus líneas de código serán revisadas por otros miembros del equipo y de la misma forma, tú también habrás revisado código de otros con el objetivo de seguir aprendiendo.
+Habrás avanzado con tu formación y estarás familiarizado con las principales técnicas y lenguajes que aplicamos en nuestro día a día. Tus líneas de código serán revisadas por otros miembros del equipo y de la misma forma, tú también habrás revisado código de otros con el objetivo de seguir aprendiendo.
 
 
 # En 6 meses…
 
-Ya no aprenderás sólo de los demás, crearás tus propios enfoques y adaptarás lo que has aprendido. Tu integración será completa, habrás celebrado varias salidas a producción y habrás aportado en propuestas comerciales y decisiones estratégicas. Habrás ido de sidrería con el equipo.
+Ya no aprenderás solo de los demás, crearás tus propios enfoques y adaptarás lo que has aprendido. Tu integración será completa, habrás celebrado varias salidas a producción y habrás aportado en propuestas comerciales y decisiones estratégicas. Habrás ido de sidrería con el equipo.
 
 
 Y como extra, habrás participado en la organización de una de las conferencias más top sobre desarrollo software, Pamplona Software Crafters.
@@ -52,7 +52,7 @@ Y como extra, habrás participado en la organización de una de las conferencias
 En 540 tenemos una serie principios marcados a fuego y que nos guían en nuestras decisiones:
 
 Entendemos el desarrollo de software como un trabajo de equipo y por tanto, el conocimiento compartido y la buena relación con los compañeros son sagrados.
-La excelencia técnica y la mejora continua son incuestionables y ponemos todos lo medios para ello: promovemos las buenas prácticas y la calidad, el aprendizaje y no escatimamos en herramientas, tiempo para formación y asistencia a conferencias.
+La excelencia técnica y la mejora continua son incuestionables y ponemos todos los medios para ello: promovemos las buenas prácticas y la calidad, el aprendizaje y no escatimamos en herramientas, tiempo para formación y asistencia a conferencias.
 Proactividad, no nos conformamos con que las cosas “vayan bien” y siempre intentamos llevarlas al siguiente nivel y mejorar continuamente.
 Autoorganización y toma de decisiones en consenso por parte de todo el equipo.
 Disfrutamos trabajando con personas fuera de nuestra área de especialización.
