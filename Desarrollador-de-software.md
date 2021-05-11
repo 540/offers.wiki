@@ -55,7 +55,7 @@ Nos gustaría que seas una persona consciente de por qué hace las cosas y se la
 
 # Con quién lo harás
 
-El equipo de 540 (@540info) lo formamos actualmente nueve personas: Pablo Albizu (_@pabloalbizu_), Gorka Moreno (_@gorkma_), Iker Mariñelarena (_@wricka69_), Mikel Ros(_@mikelros___), Javier Gutiérrez (_@javi_gut95_), Esther Elizagaray (_@calamito__), Sabina Hurtado (_@SabinaHurtado_), Javier Muruzabal (_@javimuru_) e Irati Casi (_@iraticasi_). Pablo, Gorka e Iker son los fundadores de la empresa pero tratamos de que todas las personas del equipo tengan una visión clara y puedan participar en la toma de decisiones.
+El equipo de 540 (@540info) lo formamos actualmente nueve personas: Pablo Albizu (_@pabloalbizu_), Gorka Moreno (_@gorkma_), Iker Mariñelarena (_@wricka69_), Mikel Ros(_@mikelros\__), Javier Gutiérrez (_@javi_gut95_), Esther Elizagaray (_@calamito__), Sabina Hurtado (_@SabinaHurtado_), Javier Muruzabal (_@javimuru_) e Irati Casi (_@iraticasi_). Pablo, Gorka e Iker son los fundadores de la empresa pero tratamos de que todas las personas del equipo tengan una visión clara y puedan participar en la toma de decisiones.
 
 
 # Dónde lo harás
