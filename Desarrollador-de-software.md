@@ -13,7 +13,7 @@ Somos una empresa pequeña en la que ponemos a las personas por delante de todo 
 
 Tenemos una serie principios marcados a fuego y que nos guían en nuestras decisiones:
 
--Entendemos el desarrollo de software como un **trabajo de equipo** y por tanto, el conocimiento compartido y la buena relación con los compañeros son sagrados.
+- Entendemos el desarrollo de software como un **trabajo de equipo** y por tanto, el conocimiento compartido y la buena relación con los compañeros son sagrados.
 - La **excelencia técnica** y la **mejora continua** son incuestionables y ponemos todos los medios para ello. Promovemos las buenas prácticas y la calidad, el aprendizaje y no escatimamos en herramientas, tiempo para formación y asistencia a conferencias. 
 - **Proactividad**, no nos conformamos con que las cosas “vayan bien” y siempre intentamos llevarlas al siguiente nivel y mejorar continuamente. 
 - **Autoorganización** y toma de decisiones en consenso por parte de todo el equipo.
