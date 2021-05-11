@@ -24,7 +24,7 @@ Tenemos una serie principios marcados a fuego y que nos guían en nuestras decis
 
 # Impacto y responsabilidad
 
-Como desarrollador o desarrolladora de software en 540 tendrás la oportunidad de participar junto al resto del equipo en los servicios que ofrecemos. Fundamentalmente, son tres:
+Como desarrollador-a de software en 540 tendrás la oportunidad de participar junto al resto del equipo en los servicios que ofrecemos. Fundamentalmente, son tres:
 - **Desarrollo de calidad a medida** de aplicaciones web y móvil: analizamos el problema que nos presenta el cliente para construir la solución más óptima.
 - **Ayudamos a equipos a mejorar** su forma de construir y entregar software buscando una mejora sustancial de su negocio. 
 - **Impartimos formación especializada** en testing, arquitectura de software, tecnologías concretas que utilizamos en nuestro día a día y también a medida para nuestros clientes.
